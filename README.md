@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:312E81,100:0891B2&text=ACHINTHA%20BUDDHIMA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20IT%20UNDERGRADUATE&descAlignY=58&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:312E81,100:0891B2&text=ACHINTHA%20BUDDHIMA%20RATHNAYAKA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20IT%20UNDERGRADUATE&descAlignY=58&descSize=15" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Software+Engineering+Enthusiast;Building+Modern+Web+%26+Mobile+Apps;Exploring+AI+%26+Machine+Learning;Always+Learning+%7C+Always+Building" />
 
